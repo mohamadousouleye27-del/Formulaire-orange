@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh
+}
+
+.container{
+    width: 30%;
+    height: 550px;
+    border: 3px solid whitesmoke;
+    margin: auto;
+    border-right: 10px solid orangered;
+    border-bottom: 5px solid rgb(45, 222, 222);
+    border-radius: 10px;
+}
+form{
+    background-color: white;
+    text-align: center;
+
+}
+input{
+    text-align: center;
+    padding: 8px;
+    width: 80%;
+
+}
+.C{
+    text-align: right;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+a:hover{
+    color: orangered;
+    
+}
+button{
+    background-color: orangered;
+    color: white;
+    padding: 8px;
+    width: 85%;
+
+}
